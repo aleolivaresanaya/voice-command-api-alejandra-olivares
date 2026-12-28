@@ -87,7 +87,7 @@ voice-command-api/
 
 ## 🌱 How to start the project
 
-You can open this project in [GitHub Codespaces](https://codespaces.new/4GeeksAcademy/voice-command-api) or clone it locally.
+You can open this project in [GitHub Codespaces](https://codespaces.new/aleolivaresanaya/voice-command-api-alejandra-olivares) or clone it locally.
 
 If you use Codespaces, the repository already includes a `.devcontainer` prepared for Python, Node, FastAPI, and Vite.
 
